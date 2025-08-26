@@ -1,0 +1,62 @@
+body {
+    background-color: #000a1f;
+    margin: 0;
+    padding: 0;
+}
+
+/* Default (Desktop) */
+.container {
+    margin: 100px 0 0 200px;
+    width: 70%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.container img {
+    width: 10%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: all ease-in-out 0.5s;
+}
+
+.container img:hover {
+    width: 25%;
+}
+
+/* Tablet / iPad size (≤ 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        margin: 50px auto;
+        width: 90%;
+        height: 350px;
+    }
+
+    .container img {
+        width: 15%;
+    }
+
+    .container img:hover {
+        width: 30%;
+    }
+}
+
+/* Mobile phones (≤ 600px) */
+@media (max-width: 600px) {
+    .container {
+        margin: 30px auto;
+        width: 95%;
+        height: 250px;
+        gap: 5px;
+    }
+
+    .container img {
+        width: 20%;
+    }
+
+    .container img:hover {
+        width: 40%;
+    }
+}
